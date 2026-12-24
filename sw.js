@@ -2,7 +2,7 @@
 // - Precache: App-Shell + Rechner + Loadout-Roulette + Offline-Seite
 // - HTML (Navigation): network-first, besuchte Seiten werden zwischengespeichert
 // - Gleiche Herkunft, nur GET; alles andere (Spotify usw.) geht direkt ans Netz
-const CACHE_NAME = 'frontbuch-v46';
+const CACHE_NAME = 'frontbuch-v47';
 const PRECACHE = [
   "/",
   "/rechner/",
@@ -16,15 +16,15 @@ const PRECACHE = [
   "/favicon.ico",
   "/favicon.svg",
   "/favicon-48.png",
-  "/assets/site.css?v=46",
-  "/assets/site.js?v=46",
-  "/assets/rechner.js?v=46",
-  "/assets/guides.js?v=46",
-  "/assets/guides-data.js?v=46",
-  "/assets/data.js?v=46",
-  "/assets/tools.js?v=46",
-  "/assets/challenge.js?v=46",
-  "/assets/search-data.js?v=46",
+  "/assets/site.css?v=47",
+  "/assets/site.js?v=47",
+  "/assets/rechner.js?v=47",
+  "/assets/guides.js?v=47",
+  "/assets/guides-data.js?v=47",
+  "/assets/data.js?v=47",
+  "/assets/tools.js?v=47",
+  "/assets/challenge.js?v=47",
+  "/assets/search-data.js?v=47",
   "/en/rechner/",
   "/es/rechner/",
   "/fr/rechner/"
